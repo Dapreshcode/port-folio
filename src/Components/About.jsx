@@ -19,11 +19,11 @@ const About = () => {
       <h3 className="text-3xl font-bold mt-2">Hi There! I'm <span className='text-yellow-400'>Michael Precious</span></h3>
       <p className="mt-4 text-gray-400">
         Highly motivated and detail-oriented front-end web
- developer with a passion for creating visualy
- appealing and user-friendly web applications. Skiled in
- HTML, CSS, JavaScript, and modern frameworks like
- React jsx, Next js and TailwindCSS. Proficient in translating designs into responsive
- interactive web pages.
+          developer with a passion for creating visualy
+          appealing and user-friendly web applications. Skiled in
+          HTML, CSS, JavaScript, and modern frameworks like
+          React jsx, Next js and TailwindCSS. Proficient in translating designs into responsive
+          interactive web pages.
       </p>
 
       <ul className="mt-6 space-y-2">
@@ -33,7 +33,7 @@ const About = () => {
       </ul>
 
       <button className="mt-6 bg-yellow-400 text-black px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
-        <a href="Precious_Baribe_Web_Developer_CV2.pdf" >
+        <a href="Michael_Precious_Baribe_Updated_CV.pdf" >
           Download CV
         </a>
       </button>

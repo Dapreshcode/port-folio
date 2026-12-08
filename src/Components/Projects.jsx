@@ -2,6 +2,7 @@ import React from "react";
 import project1 from "../assets/project-1.jpg";
 import project2 from "../assets/project2.png";
 import project3 from "../assets/project3.jpeg";
+import project4 from "../assets/project-4-cfcv1.png"
 import { motion } from "framer-motion";
 
 const Projects = () => {
@@ -33,6 +34,16 @@ const Projects = () => {
       github: "https://github.com/Dapreshcode/smart-income-builders.git",
       stack: ["React", "Next js", "TailwindCSS", "MDX", "Framer Motion", "GitHub", "Vercel"],
     },
+
+    {
+  id: 4,
+  title: "CFCV; Film Village Website",
+  desc: "A responsive film and content platform with a dedicated admin dashboard for managing and publishing stories.",
+  image: project4,
+  demo: "https://film-village.vercel.app",
+  github: "https://github.com/Dapreshcode/film-village",
+  stack: ["Next.js", "React", "Tailwind CSS", "PostgreSQL", "Prisma", "Better Auth", "GitHub", "Vercel"],
+},
   ];
 
   return (
